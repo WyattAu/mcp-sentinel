@@ -8,6 +8,7 @@ authors = ["WyattAu"]
 
 [dependencies]
 tamper-audit = "0.2"
+atomic-write-kit = "0.1"  # crash-safe chain saves (estate dogfood; lib target atomic_write)
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 sha2 = "0.10"

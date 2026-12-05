@@ -29,6 +29,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "atomic-write-kit"
+version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "9b766d648bfd59545e0407cb65c1f498ef87adaaa5c77c4a3bc8e0213b5ad8cc"
+
+[[package]]
 name = "autocfg"
 version = "1.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -283,6 +289,7 @@ checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 name = "mcp-sentinel"
 version = "0.1.0"
 dependencies = [
+ "atomic-write-kit",
  "serde",
  "serde_json",
  "sha2",
