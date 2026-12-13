@@ -9,6 +9,10 @@ permissions:
   contents: read
 
 jobs:
+  gate:
+    # CI-CORE C1: standard fmt/clippy/test gates from the kit.
+    uses: WyattAu/engineering-standards/.github/workflows/rust-kit.yml@kit-v1
+
   build-and-gates:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
@@ -61,7 +65,7 @@ jobs:
 
   release:
     if: startsWith(github.ref, 'refs/tags/v')
-    needs: build-and-gates
+    needs: [gate, build-and-gates]
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     permissions:
